@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dark-0: #0d0d0d;
+  --color-dark-1: #101010;
+  --color-dark-2: #131313;
+  --color-dark-3: #161616;
+  --color-dark-4: #191919;
+  --color-dark-5: #1c1c1c;
+  --color-dark-6: #1f1f1f;
+  --color-dark-7: #222222;
+  --color-dark-8: #252525;
+  --color-dark-9: #282828;
+  --color-dark-10: #2b2b2b;
+  --color-accent-text: #686868;
+}
